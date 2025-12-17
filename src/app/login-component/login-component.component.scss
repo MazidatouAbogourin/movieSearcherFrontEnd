@@ -1,0 +1,84 @@
+$primary-color: #667eea;
+$primary-hover: #5a67d8;
+$text-dark: #333;
+$text-light: #555;
+$border-color: #ccc;
+$bg-gradient: linear-gradient(135deg, #667eea, #764ba2);
+
+#wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: $text-dark;
+}
+
+form {
+  background: #fff;
+  padding: 30px;
+  width: 100%;
+  max-width: 380px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+  .inputCombo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+
+    label {
+      font-size: 14px;
+      margin-bottom: 6px;
+      color: $text-light;
+    }
+
+    input {
+      padding: 10px 12px;
+      font-size: 14px;
+      border: 1px solid $border-color;
+      border-radius: 8px;
+      transition: border-color 0.3s, box-shadow 0.3s;
+
+      &:focus {
+        outline: none;
+        border-color: $primary-color;
+        box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+      }
+    }
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: $primary-color;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+
+    &:hover {
+      background: $primary-hover;
+      transform: translateY(-1px);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}

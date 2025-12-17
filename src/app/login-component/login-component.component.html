@@ -1,0 +1,18 @@
+<div id="wrapper">
+    <h2>Login Page</h2>
+<form [formGroup]="loginForm" >
+    
+    <div class="inputCombo">
+        <label for="">Username</label>
+        <input type="text" placeholder="Please Enter Your Username..." formControlName="username">
+        <small *ngIf="loginForm.get('username')?.touched && loginForm.get('username')?.errors" class="error"> Invalid Username </small>
+    </div>
+     <div class="inputCombo">
+        <label for="">Password</label>
+        <input type="password" placeholder="Please Enter Your Password..." formControlName="password">
+        <small *ngIf="loginForm.get('password')?.touched && loginForm.get('password')?.errors" class="error"> Invalid Username </small>
+    </div>
+   <button (click)="onLogin()">Login Here</button>
+</form>
+
+</div>

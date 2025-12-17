@@ -1,0 +1,24 @@
+<div class="movie-wrapper">
+    <input type="text" placeholder="Enter the name of the movie" [formControl]="movieName">
+    <div class="movie-wrapper__list" *ngIf="movieList.length">
+            <div *ngFor="let movie of movieList" class="movie-item">
+                 <img src="{{movie.Poster}}" alt="movie poster" />
+                <div>
+                    <span>
+                        <strong>Title: </strong> {{movie.Title}} 
+                    </span>
+                    <span>
+                        <strong>Year: </strong> {{movie.Year}} 
+                    </span>
+                    <span>
+                        <strong>imdbID: </strong> {{movie.imdbID}}
+                    </span>
+                    <span>
+                        <strong>Type: </strong> {{movie.Type}} 
+
+                    </span>
+                </div>
+
+            </div>
+    </div>
+</div>
